@@ -47,7 +47,7 @@ I am aiming to build in these packages, such as:
 Packages are further described here.
 ### layout
 This app should maintain several layouts. These are the ones applicable at the moment.
-![Theme layout possibilities](https://drive.google.com/file/d/0B-pWE8CdcYiJYmxPcjhMN3Z3TEU/view?usp=sharing)
+![Theme layout possibilities](https://www.dropbox.com/s/m66prm95fj0mx78/Screen%20Shot%202015-12-09%20at%2017.22.29.png?dl=0)
 ### upload
 This package is supposed to integrate upload functionality, to other services but also to a local space.
 ### payment integration
