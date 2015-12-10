@@ -3,7 +3,7 @@ Welcome to the meteor-react-starter wiki!
 This is a meteor and react project inspired by [Telescopeapp.org] and its underlying [architecture].
 ## Theme
 The current theme relies on [izzilab:material-ui] and can be customized using objects. You will find the documentation here: [React material-ui].
-![Theme layout possibilities](https://drive.google.com/open?id=0B-pWE8CdcYiJYmxPcjhMN3Z3TEU)
+
 Here is a short example:
 
 ```javascript
@@ -32,6 +32,8 @@ Check out the [ThemeManager] javascript file to understand the important fields.
 I am aiming to build in these packages, such as:
   
   * [ ] email integration
+  * [ ] layout (default layout will be provided)
+  * [ ] upload
   * [ ] search
   * [ ] settings
   * [ ] tags
@@ -43,6 +45,11 @@ I am aiming to build in these packages, such as:
   
 ## Packages
 Packages are further described here.
+### layout
+This app should maintain several layouts. These are the ones applicable at the moment.
+![Theme layout possibilities](https://drive.google.com/file/d/0B-pWE8CdcYiJYmxPcjhMN3Z3TEU/view?usp=sharing)
+### upload
+This package is supposed to integrate upload functionality, to other services but also to a local space.
 ### payment integration
 It should be possible to add a certain payment solution to this app. Strip is currently the prefered solution.
 ### posts
