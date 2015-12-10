@@ -3,7 +3,7 @@ Welcome to the meteor-react-starter wiki!
 This is a meteor and react project inspired by [Telescopeapp.org] and its underlying [architecture].
 ## Theme
 The current theme relies on [izzilab:material-ui] and can be customized using objects. You will find the documentation here: [React material-ui].
-
+![Theme layout possibilities](https://drive.google.com/open?id=0B-pWE8CdcYiJYmxPcjhMN3Z3TEU)
 Here is a short example:
 
 ```javascript
